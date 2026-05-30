@@ -1,0 +1,7 @@
+node_modules/
+data/db/players.json
+data/db/boss.json
+data/db/guilds.json
+config.json
+.env
+*.log

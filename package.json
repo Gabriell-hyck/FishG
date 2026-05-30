@@ -1,0 +1,21 @@
+{
+  "name": "gaby-fishing",
+  "version": "1.0.0",
+  "description": "game berbasis bot discord rpg buatan (@gabrielldewaruci)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=16.11.0"
+  },
+  "author": "Gabrielldewaruci",
+  "license": "MIT"
+}
